@@ -1,3 +1,42 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+:root {
+	--ink: #e5e7eb;
+	--paper: #0f1115;
+	--accent: #f97316;
+	--accent-2: #22c55e;
+	--shadow: 0 20px 60px -30px rgba(0, 0, 0, 0.7);
+}
+
+body {
+	font-family: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+	color: var(--ink);
+	background: radial-gradient(1200px 600px at 10% -10%, #1c1f26 0%, transparent 55%),
+		radial-gradient(900px 500px at 95% 10%, #0f172a 0%, transparent 50%),
+		linear-gradient(180deg, #0b0d12 0%, #0f1115 100%);
+	min-height: 100vh;
+}
+
+h1, h2, h3 {
+	font-family: "Bebas Neue", "Space Grotesk", sans-serif;
+	letter-spacing: 0.02em;
+}
+
+.app-shell {
+	background: rgba(20, 22, 28, 0.85);
+	border: 1px solid rgba(148, 163, 184, 0.12);
+	border-radius: 24px;
+	box-shadow: var(--shadow);
+	backdrop-filter: blur(12px);
+}
+
+.app-panel {
+	background: rgba(18, 20, 26, 0.9);
+	border: 1px solid rgba(148, 163, 184, 0.12);
+	border-radius: 20px;
+	box-shadow: 0 12px 30px -18px rgba(0, 0, 0, 0.6);
+}

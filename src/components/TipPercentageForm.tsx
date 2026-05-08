@@ -27,10 +27,10 @@ export default function TipPercentageForm({setTip, tip} : TipPercentageFormProps
   return (
     <div>
         <h3 className="font-black text-2xl">Propina:</h3>
-        <form>
+        <form className="mt-4 space-y-2">
             {tipOptions.map(tipOption => (
-                <div key={tipOption.id} className="flex gap-2">
-                    <label htmlFor={tipOption.id}>{tipOption.label}</label>
+            <div key={tipOption.id} className="flex items-center gap-2">
+              <label htmlFor={tipOption.id} className="text-slate-300">{tipOption.label}</label>
                     <input
                         id={tipOption.id}
                         type="radio"

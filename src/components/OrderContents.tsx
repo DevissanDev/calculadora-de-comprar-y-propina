@@ -15,7 +15,7 @@ export default function OrderContents({order, removeItem} : OrderContentsProps) 
             {order.map( item => (
                 <div 
                     key={item.id}
-                    className="flex justify-between items-center border-t border-gray-200 py-5 last-of-type:border-b"
+                    className="flex justify-between items-center border-t border-slate-800 py-5 last-of-type:border-b"
                 >
                     <div>
                         <p className="text-lg">
@@ -27,7 +27,7 @@ export default function OrderContents({order, removeItem} : OrderContentsProps) 
                     </div>
 
                     <button
-                        className="bg-red-600 h-8 w-8 rounded-full text-white font-black"
+                        className="bg-rose-500/90 h-8 w-8 rounded-full text-slate-900 font-black"
                         onClick={() => removeItem(item.id)}
                     >
                         X
